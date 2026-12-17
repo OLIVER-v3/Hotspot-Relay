@@ -40,6 +40,29 @@ class MainActivity : AppCompatActivity() {
         b.listenHttp.setText(cfg.listenHttp.toString())
         b.targetHttp.setText(cfg.targetHttp.toString())
         b.btnPower.setOnClickListener { onPower() }
+        b.btnDetect.setOnClickListener { detect() }
+    }
+
+    private fun detect() {
+        b.btnDetect.isEnabled = false
+        b.detectResult.text = getString(R.string.scanning)
+        val exclude = setOf(cfg.listenSocks, cfg.listenHttp)
+        Thread {
+            val found = Detector.scan(exclude)
+            runOnUiThread {
+                b.btnDetect.isEnabled = !RelayService.running
+                if (found.isEmpty()) {
+                    b.detectResult.text = getString(R.string.found_none)
+                    return@runOnUiThread
+                }
+                Detector.pick(found.filter { it.socks })?.let { b.targetSocks.setText(it.port.toString()) }
+                Detector.pick(found.filter { it.http })?.let { b.targetHttp.setText(it.port.toString()) }
+                val desc = found.joinToString(", ") {
+                    "${it.port} (" + listOfNotNull(if (it.socks) "SOCKS5" else null, if (it.http) "HTTP" else null).joinToString("+") + ")"
+                }
+                b.detectResult.text = getString(R.string.found_fmt, desc)
+            }
+        }.start()
     }
 
     override fun onStart() {
@@ -91,6 +114,7 @@ class MainActivity : AppCompatActivity() {
         else RelayService.error?.let { "⚠ $it" } ?: getString(R.string.stopped)
         b.listenSocks.isEnabled = !on; b.targetSocks.isEnabled = !on
         b.listenHttp.isEnabled = !on; b.targetHttp.isEnabled = !on
+        b.btnDetect.isEnabled = !on
         b.info.text = if (on) infoText() else getString(R.string.hint)
     }
 

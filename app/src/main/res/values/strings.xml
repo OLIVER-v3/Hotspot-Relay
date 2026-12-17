@@ -13,4 +13,8 @@
     <string name="ports_note">Listen ports must differ from V2Box ports. Defaults: V2Box 10808/10809, relay 20808/20809.</string>
     <string name="bad_port">Ports must be 1024–65535 and the two listen ports must differ</string>
     <string name="notif_running">Relay is running</string>
+    <string name="detect">Auto-detect VPN port</string>
+    <string name="scanning">Scanning local ports…</string>
+    <string name="found_none">No proxy port found. Connect your VPN app first, then try again.</string>
+    <string name="found_fmt">Found: %s</string>
 </resources>

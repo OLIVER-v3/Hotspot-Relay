@@ -13,4 +13,8 @@
     <string name="ports_note">ច្រកស្តាប់ត្រូវខុសពីច្រក V2Box។ លំនាំដើម៖ V2Box 10808/10809, relay 20808/20809។</string>
     <string name="bad_port">ច្រកត្រូវនៅចន្លោះ 1024–65535 ហើយច្រកស្តាប់ទាំងពីរត្រូវខុសគ្នា</string>
     <string name="notif_running">Relay កំពុងដំណើរការ</string>
+    <string name="detect">រក port VPN ដោយស្វ័យប្រវត្តិ</string>
+    <string name="scanning">កំពុងស្កេនច្រកក្នុងម៉ាស៊ីន…</string>
+    <string name="found_none">រកមិនឃើញច្រក proxy ទេ។ សូម Connect app VPN ជាមុន ហើយសាកល្បងម្តងទៀត។</string>
+    <string name="found_fmt">រកឃើញ៖ %s</string>
 </resources>
