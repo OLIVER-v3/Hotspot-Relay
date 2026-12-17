@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hotspot Relay</string>
+    <string name="start">START</string>
+    <string name="stop">STOP</string>
+    <string name="running">Relay is running</string>
+    <string name="stopped">Stopped</string>
+    <string name="hint">1) Connect in V2Box (keep it running).\n2) Turn on your phone hotspot.\n3) Press START.\nThen set the proxy on the other device to your hotspot IP.</string>
+    <string name="use_ip">On the other device set Wi-Fi proxy (Manual) to this host:</string>
+    <string name="ports_title">Ports: listen (hotspot) → V2Box</string>
+    <string name="socks">SOCKS5</string>
+    <string name="http">HTTP</string>
+    <string name="ports_note">Listen ports must differ from V2Box ports. Defaults: V2Box 10808/10809, relay 20808/20809.</string>
+    <string name="bad_port">Ports must be 1024–65535 and the two listen ports must differ</string>
+    <string name="notif_running">Relay is running</string>
+</resources>

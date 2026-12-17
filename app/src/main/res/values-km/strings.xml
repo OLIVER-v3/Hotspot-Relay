@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hotspot Relay</string>
+    <string name="start">ចាប់ផ្តើម</string>
+    <string name="stop">បញ្ឈប់</string>
+    <string name="running">Relay កំពុងដំណើរការ</string>
+    <string name="stopped">បានបញ្ឈប់</string>
+    <string name="hint">១) ភ្ជាប់ក្នុង V2Box (ទុកឲ្យដំណើរការ)។\n២) បើក Hotspot លើទូរស័ព្ទ។\n៣) ចុច ចាប់ផ្តើម។\nបន្ទាប់មកកំណត់ proxy លើឧបករណ៍ម្ខាងទៀតជា IP របស់ hotspot។</string>
+    <string name="use_ip">លើឧបករណ៍ម្ខាងទៀត កំណត់ Wi-Fi proxy (Manual) ជា Host នេះ៖</string>
+    <string name="ports_title">ច្រក៖ ស្តាប់ (hotspot) → V2Box</string>
+    <string name="socks">SOCKS5</string>
+    <string name="http">HTTP</string>
+    <string name="ports_note">ច្រកស្តាប់ត្រូវខុសពីច្រក V2Box។ លំនាំដើម៖ V2Box 10808/10809, relay 20808/20809។</string>
+    <string name="bad_port">ច្រកត្រូវនៅចន្លោះ 1024–65535 ហើយច្រកស្តាប់ទាំងពីរត្រូវខុសគ្នា</string>
+    <string name="notif_running">Relay កំពុងដំណើរការ</string>
+</resources>
